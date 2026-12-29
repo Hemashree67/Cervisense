@@ -1,0 +1,13 @@
+venv/
+node_modules/
+__pycache__/
+*.pyc
+data/
+frontend/dist/
+.env
+*_backup*.py
+*before_fix*.py
+fix_backend*.py
+old_models_v1/
+.vscode/
+backend/reports/screening_report.pdf

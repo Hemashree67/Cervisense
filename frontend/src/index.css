@@ -1,0 +1,17 @@
+@import "leaflet/dist/leaflet.css";
+@import "tailwindcss";
+@import "tailwindcss";
+
+@theme {
+  --color-teal-ink: #08343A;
+  --color-teal-deep: #0F626C;
+  --color-mint: #EAF6F4;
+  --color-rose: #D6536D;
+  --color-gold: #C99A3B;
+  --font-display: "Fraunces", serif;
+  --font-body: "Inter", sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+}
